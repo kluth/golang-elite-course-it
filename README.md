@@ -1,20 +1,18 @@
-# Corso Elite Go Systems Architect
+# Level 10: level10
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Il labirinto del tempo! Worker Pools per il lavoro parallelo.
 
-Requisiti:
-- **Go**: Versione 1.22+
-- **Git**
+### 📝 Riepilogo
+Pool di worker.
 
-Come iniziare:
-1. Fai il checkout del primo branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Leggi il `README.md`.
+### ⌨️ Aiuto Sintassi
+Routine `go` e canali `chan`.
+
+### 📚 Migliori Fonti
+- [Go by Example: Worker Pools](https://gobyexample.com/worker-pools)
+- [Learn Go with Tests: Concurrency](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/concurrency)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
