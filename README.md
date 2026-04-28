@@ -1,20 +1,18 @@
-# Corso Elite Go Systems Architect
+# Level 16: level16
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Le Legioni! Strategy per il combattimento, State per la formazione.
 
-Requisiti:
-- **Go**: Versione 1.22+
-- **Git**
+### 📝 Riepilogo
+Modelli comportamentali.
 
-Come iniziare:
-1. Fai il checkout del primo branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Leggi il `README.md`.
+### ⌨️ Aiuto Sintassi
+Delega del contesto.
+
+### 📚 Migliori Fonti
+- [Strategy](https://refactoring.guru/design-patterns/strategy/go/example)
+- [State](https://refactoring.guru/design-patterns/state/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
