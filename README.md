@@ -1,20 +1,18 @@
-# Corso Elite Go Systems Architect
+# Level 18: level18
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+La Via Appia! Chain of Responsibility per i messaggi, Command per gli ordini.
 
-Requisiti:
-- **Go**: Versione 1.22+
-- **Git**
+### 📝 Riepilogo
+Pipeline di elaborazione.
 
-Come iniziare:
-1. Fai il checkout del primo branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Leggi il `README.md`.
+### ⌨️ Aiuto Sintassi
+Handler a lista collegata.
+
+### 📚 Migliori Fonti
+- [Chain of Responsibility](https://refactoring.guru/design-patterns/chain-of-responsibility/go/example)
+- [Command](https://refactoring.guru/design-patterns/command/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
