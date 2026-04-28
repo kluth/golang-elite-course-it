@@ -1,20 +1,18 @@
-# Corso Elite Go Systems Architect
+# Level 3: level3
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Il guardiano del Pantheon! L'incapsulamento protegge i segreti.
 
-Requisiti:
-- **Go**: Versione 1.22+
-- **Git**
+### 📝 Riepilogo
+Visibilità del pacchetto.
 
-Come iniziare:
-1. Fai il checkout del primo branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Leggi il `README.md`.
+### ⌨️ Aiuto Sintassi
+`minuscolo` è privato, `Maiuscolo` è pubblico.
+
+### 📚 Migliori Fonti
+- [Effective Go: Names](https://golang.org/doc/effective_go#names)
+- [Go by Example: Structs](https://gobyexample.com/structs)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
