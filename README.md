@@ -1,20 +1,18 @@
-# Corso Elite Go Systems Architect
+# Level 6: level6
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+L'Idra di Lerna! Usa le interfacce per separare la logica.
 
-Requisiti:
-- **Go**: Versione 1.22+
-- **Git**
+### 📝 Riepilogo
+Interfacce implicite.
 
-Come iniziare:
-1. Fai il checkout del primo branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Leggi il `README.md`.
+### ⌨️ Aiuto Sintassi
+`type I interface { M() }`
+
+### 📚 Migliori Fonti
+- [Effective Go: Interfaces](https://golang.org/doc/effective_go#interfaces)
+- [Learn Go with Tests: Mocking](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/mocking)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
